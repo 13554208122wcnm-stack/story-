@@ -1,0 +1,62 @@
+第一章（情色章）
+
+    他第一次入场，端杯站角落，看见 Emma。
+    她认出他，怔住，主动过来：「You're in my seminar.」
+    她让出座位；他察觉她看人的方式与别人不同。
+    他问是不是常来；她答「Fifth time」，急补「No group stuff. I just like being watched.」自嘲「Weird.」
+    她指着贴纸问要不要「the full thing」，卡词，改用 participation 比划；他答「Depends who's asking.」
+    她说「Show you something. So you're less nervous.」
+    她坦白从没做过；起手太紧、松脱、刮到他。
+    他提示 slower，她立刻放轻，求证「Like that?」
+    她逐一解释 shaft、head、slit、precum、balls；承认读了资料，怕显得蠢。
+    她借自己的湿意动作变顺；手腕酸了甩一下又继续。
+    她要求「tell me when」；到时没躲，只「Oh!」一声，盯着掌心核对。
+    她说「a lot」，被夸后说有点为自己骄傲；叮嘱别在学校说，他答应。
+
+第二章（情色章）
+
+    周二短信：周四情侣半价。借口「你跟我一样穷」，条件「They have to think we're together.」
+    巷口等。借来的男式开衫，提前叮嘱：「Let me do the talking. Don't look surprised — you're very readable.」
+    门口：「He's with me. Couple's rate.」硬币滚走，她蹲下捡，他按住裙摆，她脸红透。
+    贴纸贴在锁骨下，比上次低。他问为什么说是情侣，她先答「Cheaper.」
+    真话：一个人来太累，陌生人先替她判定「Available. Or sad. Or both.」跟他进来就省了解释——「I like that they think someone picked me.」
+    他问他们看时在想什么；她纠正：「That's what you think. Not them.」被看是带包装的恭维，核心是 being picked。
+    陌生人最安全，不会事后提要求；但只能看不能碰——「Look, don't join.」
+    关系定性：不是男朋友，才认识八周。「I like you quite a lot, which is inconvenient.」可这是「true, and small, and here」。
+    她只让一个人碰，插入尤其保守：「Everything else is a performance. That part isn't.」
+    提乳交，两个词 tit wank / mammary intercourse；理由最低风险、什么都不插进去，还有「I've got them, it'd be a shame to —」
+    解扣手抖，掏出来看三秒，「It's bigger than the diagrams」；干涩，往手心吐，嫌不够，他让再吐，自嘲「Unglamorous.」；第一下压偏，第二下才进半截。
+    一句 Eyes. 逼她睁眼；一句 slower 让她慢下来反而更受不了。
+    有人驻足，她不敢抬头：「Rude to keep going, or ruder to stop?」被要求继续后加大幅度；事后才知道被看了一分半，又惊又笑「I did that.」
+    他要到时她 Say when 没躲，盯着看完；事后评价「More than I pictured」，互相擦掉。
+    靠肩说最糟的是得光着胸口去洗手间——「And I'm looking forward to it.」最后请他陪到门口。
+
+第三章（情色章）
+
+    周三短信，她先开口：「Something with subtitles. Nobody goes to those.」挑周二最后一场，「Fewer eyes.」又补「Well. Two eyes.」
+    大厅几乎空的。她头发全挽上去，领口开到胸骨下，薄裙到腿根。
+    他说从没仔细看过女人的身体，只会看 diagram；她说「That's the worst part — I like it.」
+    灯暗，她一件件脱，叠好压在隔壁空座，然后看他看。五分钟，她先用手挡，后来手全放下，膝盖分开。
+    冷光下才看清：胸重、微垂，乳晕浅，乳头慢慢立起；腰细，小腹一层软；小阴唇露着，已经湿了。
+    他问这些叫什么；她逐个答 breasts、areola、nipple、labia、clitoris，最后一个卡了两秒。问为什么湿：「Because you're looking.」
+    她抓他手腕：「Keep touching me. Please.」
+    他托了一下，她往下沉，漏出声又咬住唇；「Slower.」「Like that?」「Don't ask every time.」
+    到腿根她主动分开膝盖，抖得明显：「Nobody's touched me there but me.」前排回头，她不敢抬：「Rude to stop now, or ruder?」「Ruder to stop.」「Okay. Don't stop then.」
+    电影剩十几分钟，她低头看见他裤子的深色，愣住，然后笑：「I didn't even touch you once. Five minutes of me sitting still — I'm going to think about this for a week.」
+    灯亮前穿好，抹掉他手上的蹭在自己手背：「Fair's fair.」
+    路口分开，她袖子长过手：「Text me when you're home. Not the other way round.」走远又回头：「Thanks for looking properly. Nobody ever has.」
+
+第四章（剧情章）
+
+   周四上午，二号阶梯教室，教授讲解并查集（DSU）。他从后门进来，坐到 Emma 旁边。
+   Emma 正在记笔记，他发现她把星期二的树画到了今天的笔记上。
+   他借教授讲解 find(a) == find(b)，调侃两人已经 connected；她指出真正含义是再添加边就会形成 cycle。
+   他继续用「nothing happens」「just sit there」调侃，Emma 警告他不要整节课都这样。
+   他借 Path Compression 调侃「keep flattening it out」「shorter」「nothing left to climb」，Emma 承认他说得没错，反而更恼。
+   教授讲 Union by Rank，他借「smaller under the larger」开玩笑；Emma 提前阻止他继续发挥。
+   他改口说「being picked」，Emma 听出双关，称这是听过最动听的 Union by Rank 描述。
+   他把手放到桌子下面的 Emma 膝盖上；她明显紧张，但没有让他停下。
+   她问他为什么偏偏在课堂上这样，他答「Because you can't leave.」，并提起她昨天在电影院说过的「keep going」。
+   Emma 在笔记边栏写下「you're going to ruin my notes」；他回复「your notes are already ruined」。
+   教授讲 Kruskal 算法，他借「take it or leave it」「once it's in, it's in」暗示关系的确定性。
+   Emma 重复「Permanently」，听出了其中的另一层含义，最后欲言又止。
